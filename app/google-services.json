@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "167710112683",
+    "firebase_url": "https://kanban-d600e-default-rtdb.firebaseio.com",
+    "project_id": "kanban-d600e",
+    "storage_bucket": "kanban-d600e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:167710112683:android:45f21789c33e83dc2930ee",
+        "android_client_info": {
+          "package_name": "com.antonio.task"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmhWbKyEqqVDM9ri6hnC2cIGcO8dJUseM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
